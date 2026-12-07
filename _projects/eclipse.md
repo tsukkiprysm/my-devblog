@@ -5,7 +5,7 @@ subtitle: "Photos and a fragmented mind"
 image: /img/project_eclipse.jpg
 header_img: /img/eclipse_header.jpg
 excerpt: You’re in a weird, yet familiar environment, and you have no idea where you are, or even WHO you are. Your only way of finding out those informations and getting out of there is finding picture pieces a clues that will fill the gap in yout memory.
-order: 4
+order: 5
 authors:
   - name: Graziella Custódio
     github: https://github.com/tsukkiprysm

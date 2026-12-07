@@ -5,7 +5,7 @@ subtitle: "My place to share my projects"
 image: /img/project_devblog.jpg
 header_img: /img/devblog_header.jpg
 excerpt: This is my place to share the process of the projects I make! From academic to personal projects, here you'll find all the insights and details of the websites, games and apps designed and developed by yours truly.
-order: 5
+order: 1
 title_font: "'Courier Prime', monospace"
 title_weight: "bold"
 ---

@@ -5,7 +5,7 @@ subtitle: "Reconfiguring traditional ways"
 image: /img/project_nimigram.jpg
 header_img: /img/nimigram_header.jpg
 excerpt: Nimi comes from the greek Mnimi that means memory, so “Nimigram” means Registered Memory. Here you can share letters that can include links to playlists or songs, and even videos and images, so everyone can share their moments and memories privately with the people that matter.
-order: 1
+order: 2
 title_font: "Georgia, serif"
 title_weight: "700"
 ---
