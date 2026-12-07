@@ -33,6 +33,10 @@
     font-weight: 400;
     font-style: normal;
 }
+
+.georgia {
+    font-family: Georgia, serif;
+}
 #project_page h1,
 #project_page h2,
 #project_page h3 {
