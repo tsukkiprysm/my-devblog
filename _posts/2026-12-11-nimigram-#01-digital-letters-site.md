@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Nimigram #01 Digital letters site"
-date: 2026-10-11
+date: 2026-12-11
 image: /img/postimg/p_nm_261211.jpg
 excerpt: I'm writing a little (a lot) late, since the process for this project actually began back in October...
 tags: [nimigram]
